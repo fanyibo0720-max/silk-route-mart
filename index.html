@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silk Route Mart – Imported Products</title>
+<meta name="description" content="Quality products imported direct from China at factory prices. Cash on delivery and wholesale rates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F4F4F4;color:#111;font-family:Poppins,system-ui,sans-serif}
+  a{color:#111}a:hover{color:#555}
+  .wrap{padding:20px 16px 0}
+  .box{max-width:1200px;margin:20px auto 0;background:#fff;border-radius:24px}
+  header{max-width:1200px;margin:0 auto;background:#fff;border-radius:999px;padding:14px 28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  .logo{font-weight:700;font-size:20px}
+  nav{display:flex;flex-wrap:wrap;gap:28px;font-size:15px;font-weight:500}
+  nav a{text-decoration:none}
+  .hero{padding:72px 24px;text-align:center}
+  .hero small{display:block;margin-bottom:12px;font-size:14px;font-weight:500;color:#555}
+  .hero h1{margin:0 auto 16px;max-width:760px;font-size:clamp(34px,6vw,52px);line-height:1.1;letter-spacing:-.02em}
+  .hero p{margin:0 auto 32px;max-width:560px;font-size:17px;line-height:1.6;color:#555}
+  .btn{display:inline-block;background:#111;color:#fff;text-decoration:none;padding:14px 32px;border-radius:8px;font-weight:600}
+  .btn:hover{background:#333;color:#fff}
+  #products{padding:56px 32px}
+  #products h2{margin:0;text-align:center;font-size:36px}
+  .sub{margin:6px 0 28px;text-align:center;color:#555;font-size:15px}
+  .cats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:36px}
+  .cats button{min-height:44px;padding:0 20px;border-radius:999px;font:500 14px Poppins,sans-serif;cursor:pointer;background:#fff;color:#111;border:1px solid #D4D4D4}
+  .cats button.on{background:#111;color:#fff;border-color:#111}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+  .card{border:1px solid #E6E6E6;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+  .img{height:200px;border-radius:10px;background:#F4F4F4;display:flex;align-items:center;justify-content:center;color:#6B6B6B;font-size:13px;margin-bottom:10px;overflow:hidden}
+  .img img{width:100%;height:100%;object-fit:contain}
+  .card h3{margin:0;font-size:16px}
+  .card p{margin:0;color:#555;font-size:13px;line-height:1.5;flex-grow:1}
+  .price{font-weight:700;font-size:18px;margin:6px 0 10px}
+  .card .btn{display:block;text-align:center;padding:12px;font-size:14px}
+  .feats{max-width:1200px;margin:20px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .feats div{background:#fff;border-radius:20px;padding:28px}
+  .feats h3{margin:0 0 6px;font-size:17px}
+  .feats p{margin:0;color:#555;font-size:14px;line-height:1.6}
+  footer{max-width:1200px;margin:20px auto 0;background:#111;color:#D4D4D4;border-radius:24px 24px 0 0;padding:48px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+  footer h3{margin:0 0 6px;font-size:14px;color:#fff}
+  footer p{margin:0;font-size:14px}
+  footer a{color:#D4D4D4}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header id="top">
+  <span class="logo">Silk Route Mart</span>
+  <nav>
+    <a href="#top">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="box hero">
+  <small>Imported direct from China</small>
+  <h1>Quality products. Factory prices.</h1>
+  <p>Gadgets, home goods and fashion sourced from trusted suppliers and delivered to your door. Buy one piece or buy in bulk.</p>
+  <a class="btn" href="#products">Shop now</a>
+</section>
+
+<section class="box" id="products">
+  <h2>Our Collection</h2>
+  <p class="sub">Handpicked products for every need</p>
+  <div class="cats" id="cats"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section class="feats">
+  <div><h3>Cash on delivery</h3><p>Pay when your order arrives at your door.</p></div>
+  <div><h3>Quality checked</h3><p>Every product is checked before it ships to you.</p></div>
+  <div><h3>Wholesale rates</h3><p>Lower prices on bulk orders for shop owners. Ask us for a quote.</p></div>
+</section>
+
+<footer id="contact">
+  <div><div class="logo" style="color:#fff;margin-bottom:6px">Silk Route Mart</div><p>Imported products, honest prices.</p></div>
+  <div><h3>WhatsApp / Phone</h3><p>[YOUR NUMBER]</p></div>
+  <div><h3>Email</h3><p>[YOUR EMAIL]</p></div>
+  <div><h3>Address</h3><p>[YOUR CITY / ADDRESS]</p></div>
+</footer>
+
+</div>
+
+<script>
+  // ===== Settings: change these =====
+  // Your WhatsApp number with country code, digits only (example: 8801XXXXXXXXX)
+  const WHATSAPP = "";
+  // Your products. To add a photo, put the image file in the repo and write its name in "img".
+  const PRODUCTS = [
+    { cat: "Electronics", name: "Wireless Earbuds", desc: "Bluetooth 5.3, charging case, touch controls.", price: "[PRICE]", img: "" },
+    { cat: "Electronics", name: "Smart Watch", desc: "Fitness tracking, call alerts, long battery life.", price: "[PRICE]", img: "" },
+    { cat: "Electronics", name: "Power Bank 20000mAh", desc: "Fast charging with USB and Type-C ports.", price: "[PRICE]", img: "" },
+    { cat: "Home", name: "LED Strip Lights", desc: "Colour-changing lights with remote control.", price: "[PRICE]", img: "" },
+    { cat: "Home", name: "Kitchen Gadget Set", desc: "Choppers, peelers and organisers for daily cooking.", price: "[PRICE]", img: "" },
+    { cat: "Fashion", name: "Travel Backpack", desc: "Water-resistant, laptop sleeve, USB port.", price: "[PRICE]", img: "" },
+    { cat: "Fashion", name: "Women's Handbag", desc: "Trendy designs in multiple colours.", price: "[PRICE]", img: "" },
+    { cat: "Kids", name: "Educational Toys", desc: "Building blocks and learning games for ages 3+.", price: "[PRICE]", img: "" }
+  ];
+  // ==================================
+
+  const cats = ["All", ...new Set(PRODUCTS.map(p => p.cat))];
+  let current = "All";
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+
+  function orderLink(p) {
+    if (!WHATSAPP) return "#contact";
+    const msg = encodeURIComponent("Hi, I want to order: " + p.name);
+    return "https://wa.me/" + WHATSAPP + "?text=" + msg;
+  }
+
+  function render() {
+    document.getElementById("cats").innerHTML = cats.map(c =>
+      `<button type="button" class="${c === current ? "on" : ""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+    const list = current === "All" ? PRODUCTS : PRODUCTS.filter(p => p.cat === current);
+    document.getElementById("grid").innerHTML = list.map(p => `
+      <div class="card">
+        <div class="img">${p.img ? `<img src="${esc(p.img)}" alt="${esc(p.name)}">` : "[Product photo]"}</div>
+        <h3>${esc(p.name)}</h3>
+        <p>${esc(p.desc)}</p>
+        <span class="price">${esc(p.price)}</span>
+        <a class="btn" href="${orderLink(p)}" ${WHATSAPP ? 'target="_blank" rel="noopener"' : ""}>Buy Now</a>
+      </div>`).join("");
+  }
+
+  document.getElementById("cats").addEventListener("click", e => {
+    const b = e.target.closest("button");
+    if (b) { current = b.dataset.cat; render(); }
+  });
+  render();
+</script>
+</body>
+</html>
